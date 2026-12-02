@@ -4,6 +4,8 @@ import numpy as np
 equ='x**3 - x - 11'
 def f(x):
     try:
+        #hello
+        
         return eval(equ)
     except Exception as e:
         print(f"Invalid synatx due to {e}")
